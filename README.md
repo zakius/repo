@@ -2,7 +2,9 @@
 
 dnf, apt and F-Droid repositories at <https://repo.zakius.xyz> for the apps in
 [apps.txt](apps.txt): the latest GitHub release of each, with signed metadata. The
-packages stay on GitHub; the server redirects each download there.
+packages stay on GitHub: the server redirects each rpm and deb download there, and
+streams each APK from there (F-Droid doesn't follow redirects), keeping an APK until
+nobody has downloaded it for 5 days.
 
 - [build.sh](build.sh) builds the site; [the publish workflow](.github/workflows/publish.yml)
   runs it and force-pushes the result to the `site` branch. An app's release workflow

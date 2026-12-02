@@ -11,6 +11,7 @@ services:
     volumes:
       - ./data:/srv:ro
       - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - apk-cache:/var/cache/nginx/apk
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.repo.rule=Host(`repo.zakius.xyz`)"
@@ -39,3 +40,6 @@ services:
     volumes:
       - ./data:/data
       - ./sync.sh:/sync.sh:ro
+
+volumes:
+  apk-cache:

@@ -29,7 +29,7 @@ jobs:
       - name: Install tools
         run: |
           apt-get update -qq
-          apt-get install -y -qq --no-install-recommends git gh createrepo-c apt-utils gnupg fdroidserver ca-certificates
+          apt-get install -y -qq --no-install-recommends curl git gh createrepo-c apt-utils gnupg fdroidserver ca-certificates
       - uses: actions/checkout@v5
       - name: Build
         env:

@@ -25,7 +25,6 @@ gpg --export > "$site/zakius.gpg"
 while read -r app; do
     case $app in '' | '#'*) continue ;; esac
     tag=$(gh api "repos/zakius/$app/releases/latest" --jq .tag_name)
-    echo "$app $tag" >> "$site/releases.txt"
     for asset in $(gh api "repos/zakius/$app/releases/tags/$tag" --jq '.assets[].name'); do
         case $asset in
             *.rpm) dest=$site/rpm/$app/$tag/$asset ;;
@@ -33,6 +32,9 @@ while read -r app; do
             *.apk) dest=$work/fdroid/repo/${app}__${tag}__$asset ;;
             *) continue ;;
         esac
+        # The publish workflow compares this list with the published one; an asset added to an
+        # existing release (Courier's rpm comes a few minutes after the release) counts as a change.
+        echo "$app $tag $asset" >> "$site/releases.txt"
         mkdir -p "$(dirname "$dest")"
         gh release download "$tag" -R "zakius/$app" -p "$asset" -O "$dest"
     done

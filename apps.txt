@@ -1,0 +1,7 @@
+# GitHub repositories under zakius/ whose latest release goes into the repositories.
+# build.sh takes every .rpm, .deb and .apk asset of that release.
+# The browsers (oganesson, tennessine) have their own repositories at packages.zakius.xyz.
+finimal
+caravanserai
+kwake
+courier

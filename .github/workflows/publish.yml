@@ -1,0 +1,56 @@
+name: publish
+
+# Builds the site (build.sh) and force-pushes it to the site branch, which the server
+# pulls within a minute (server/sync.sh). Each app's release workflow sends the
+# "release" dispatch once its GitHub release exists; the schedule catches a missed one.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [release]
+  schedule:
+    - cron: "23 */6 * * *"
+
+# One run at a time; a newer pending run replaces an older pending one.
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container: debian:trixie
+    steps:
+      - name: Install tools
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq --no-install-recommends git gh createrepo-c apt-utils gnupg fdroidserver ca-certificates
+      - uses: actions/checkout@v5
+      - name: Build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          FDROID_KEYSTORE: ${{ secrets.FDROID_KEYSTORE }}
+          FDROID_KEYSTORE_PASS: ${{ secrets.FDROID_KEYSTORE_PASS }}
+        run: ./build.sh
+      - name: Push to the site branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          # A dispatch or schedule that finds the same releases leaves the site as it is.
+          published=$(curl -fsS "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/site/releases.txt" || true)
+          if [ "$EVENT" != push ] && [ "$EVENT" != workflow_dispatch ] && [ "$published" = "$(cat site/releases.txt)" ]; then
+            echo "Releases unchanged:"; cat site/releases.txt; exit 0
+          fi
+          cd site
+          git init -q -b site
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Publish $(tr '\n' ' ' < releases.txt)"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" site

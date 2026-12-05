@@ -1,0 +1,17 @@
+finimal v0.10.17 finimal-0.10.17-1.x86_64.rpm
+finimal v0.10.17 finimal-0.10.17-arm64-v8a.apk
+finimal v0.10.17 finimal-0.10.17-armeabi-v7a.apk
+finimal v0.10.17 finimal-0.10.17-x86.apk
+finimal v0.10.17 finimal-0.10.17-x86_64.apk
+finimal v0.10.17 finimal_0.10.17_amd64.deb
+caravanserai v0.1.76 caravan-0.1.76.apk
+caravanserai v0.1.76 dragoman-0.1.76-1.x86_64.rpm
+caravanserai v0.1.76 dragoman-0.1.76.apk
+caravanserai v0.1.76 dragoman_0.1.76_amd64.deb
+kwake v3.3.1 kwake-aarch64.rpm
+kwake v3.3.1 kwake-amd64.deb
+kwake v3.3.1 kwake-arm64.deb
+kwake v3.3.1 kwake-x86_64.rpm
+courier v0.1.5 courier-0.1.5-1.x86_64.rpm
+grampus v26.08.3-9.fc45 grampus-26.08.3-9.fc45.x86_64.rpm
+grampus v26.08.3-9.fc45 grampus_26.08.3-9_amd64.deb

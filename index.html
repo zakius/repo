@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>repo.zakius.xyz</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --bg: #fdfdfc; --muted: #5f6368; --code: #f1f1ef; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e6e6e3; --bg: #161615; --muted: #a0a09b; --code: #232321; } }
+  body { font: 16px/1.55 system-ui, sans-serif; color: var(--fg); background: var(--bg); max-width: 46rem; margin: 2.5rem auto; padding: 0 16px; }
+  h1 { font-size: 1.6rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  p.lead { color: var(--muted); margin-top: 0; }
+  pre { background: var(--code); padding: .8rem 1rem; border-radius: 6px; overflow-x: auto; font-size: .87rem; }
+  code { font-size: .9em; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<h1>repo.zakius.xyz</h1>
+<p class="lead">Package repositories for
+<a href="https://github.com/zakius/finimal">finimal</a>,
+<a href="https://github.com/zakius/caravanserai">dragoman and caravan</a>,
+<a href="https://github.com/zakius/kwake">kwake</a>,
+<a href="https://github.com/zakius/courier">Courier</a> and
+<a href="https://github.com/zakius/grampus">grampus</a>.
+Each holds the latest GitHub release; downloads come from GitHub.
+The browsers have their own at <a href="https://packages.zakius.xyz">packages.zakius.xyz</a>.</p>
+
+<h2>Fedora</h2>
+<pre>sudo curl -fsSLo /etc/yum.repos.d/zakius.repo https://repo.zakius.xyz/zakius.repo
+sudo dnf install finimal</pre>
+
+<h2>Debian and Ubuntu</h2>
+<pre>sudo curl -fsSLo /usr/share/keyrings/zakius.gpg https://repo.zakius.xyz/zakius.gpg
+echo "deb [signed-by=/usr/share/keyrings/zakius.gpg] https://repo.zakius.xyz/deb ./" \
+  | sudo tee /etc/apt/sources.list.d/zakius.list
+sudo apt update &amp;&amp; sudo apt install finimal</pre>
+
+<h2>Android (F-Droid, Droid-ify, Neo Store, Obtainium)</h2>
+<p>Add the repository <a href="https://repo.zakius.xyz/fdroid/repo?fingerprint=BE9F0A7D06DBC312D7D5C5BCEA3FA09BF1902A413E323706ACADB027DE4D4000"><code>https://repo.zakius.xyz/fdroid/repo</code></a>.<br>
+Fingerprint: <code>BE9F0A7D06DBC312D7D5C5BCEA3FA09BF1902A413E323706ACADB027DE4D4000</code></p>
+
+<h2>Signing key</h2>
+<p><a href="zakius.asc">zakius.asc</a>, fingerprint <code>94652EDC2834D52E72E854B85B30116F2A727A3E</code>.</p>
+</body>
+</html>

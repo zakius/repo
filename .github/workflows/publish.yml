@@ -29,7 +29,8 @@ jobs:
       - name: Install tools
         run: |
           apt-get update -qq
-          apt-get install -y -qq --no-install-recommends curl git gh createrepo-c apt-utils gnupg fdroidserver ca-certificates
+          apt-get install -y -qq --no-install-recommends curl git gh createrepo-c apt-utils gnupg fdroidserver ca-certificates \
+            rpm rpm2cpio cpio appstream-compose librsvg2-common
       - uses: actions/checkout@v5
       - name: Build
         env:

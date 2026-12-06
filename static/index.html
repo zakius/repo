@@ -33,7 +33,7 @@ sudo dnf install finimal</pre>
 
 <h2>Debian and Ubuntu</h2>
 <pre>sudo curl -fsSLo /usr/share/keyrings/zakius.gpg https://repo.zakius.xyz/zakius.gpg
-echo "deb [signed-by=/usr/share/keyrings/zakius.gpg] https://repo.zakius.xyz/deb ./" \
+echo "deb [signed-by=/usr/share/keyrings/zakius.gpg] https://repo.zakius.xyz/deb stable main" \
   | sudo tee /etc/apt/sources.list.d/zakius.list
 sudo apt update &amp;&amp; sudo apt install finimal</pre>
 

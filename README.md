@@ -15,7 +15,8 @@ nobody has downloaded it for 5 days.
   repodata, and `dep11/` in the apt suite `stable` (`deb [...] https://repo.zakius.xyz/deb stable main`).
   The flat apt repository (`... /deb ./`) has the same packages but can't carry a catalog.
 - [server/](server) runs on oracle in `~/repo`: nginx, and a loop that pulls the `site`
-  branch every minute.
+  branch every minute. While its containers restart, an APK request gets a 404 that
+  Cloudflare may keep serving afterwards; purge that URL from Cloudflare's cache.
 - Secrets here: `GPG_PRIVATE_KEY` (dnf and apt metadata), `FDROID_KEYSTORE` (base64
   PKCS12) and `FDROID_KEYSTORE_PASS`.
 

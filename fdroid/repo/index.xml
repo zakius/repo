@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="zakius" pubkey="308204d9308202c1a00302010202081a53c47a5117ef13300d06092a864886f70d01010c0500301a311830160603550403130f7265706f2e7a616b6975732e78797a3020170d3236313230323038333433355a180f32303534303431393038333433355a301a311830160603550403130f7265706f2e7a616b6975732e78797a30820222300d06092a864886f70d01010105000382020f003082020a0282020100e5a9ad0c3328f8f4b7ee61b1ccc484755826a5d2b8a676fe65e5007bbefd699b47c0c506d828d86285b8f7f77ccd9b12bc2d323ee13f7d6317d2afb0d3e9db0d9ca662cad50ce3893a20fd1cdd387f6a415172632015ac659c40aa58bd28b132d898cdf4c2ea3c5f1ce314748760c691e4828d9a8c7671f1a7b411bf7b76740f32491e86acfe959e3f111c18a7c78a53bc115ee1a9f59f600cca6e4e3ae3850ad34fee873c4650a2d6563b9993563848055f352ff613328fb9163736a361df4a477b282620e3bf811fd5b97d046601f9bece43bdb2b0583b6a64d123942f52ab139f82600727b3c34e6d2aed5f47dc6e734bf47e1fc95e51acf4640fe5ae67c8bb9b739cbbe17cc36725188a0f828aafe701768f01a1d8fb6417cc16356b51d6ec157c92914e0e59404e2bc10371c5c1c9f472ef0b132935ed27dfdf085f8c0313b13850363e6821ea9f694975ff74f1c6174c1eaa9f1f82feb2e996ad787e984c0cbaac142f342e80ebff644c92dadea0e36517478fb3668d89b613f0e9ee2f2b71411692a6200cf851d116ed83fbe844b5b1938dda2ca1dd0009899f45e5c8b6ddeb89a93e9cb4c687dda9e20a62696665113130188ea2deab6cee4e3ae4352ade287ef6009be878714e101b2f6c4e1c3abf756f4e0f57851a8726558ee9b20b80fd7d5017f5f925433217fcc3f6cbf2563c5d337d99680c9b6070475940df0203010001a321301f301d0603551d0e041604148eef7afde971c8c65e85e879c4159499a87815e4300d06092a864886f70d01010c05000382020100c0f1059c1acb530f215536caafd83b63b6f2a9709efa018424386a201ff650fd7c6876a0d62a57e3eca64a866da2b5592bb090c9f32864b1a2c55d101fc4ccf00b477b63f3109453e6147ccb712c5833302d0c2bf25b5176b9d2eeb22b10ad49d0ea5017ce4c88525b1ac321d7d4711358c4baf560b224a734439f360a616ad5541ede64f0d3dd9409ce537c866133d4e90beff936bb1abc34fa9ac661f87435e63007094eeaea5e097963602394c31efba2e37bb5471e29451bf38c2f3dbb37c9506bae3e3b3bdbee9c540d1948d40c880864432bc4756767b91e2698aa67e402d710bad5ef5ac7ed4dd8bf410abd0f077f94b3181c495b595e7f794f62511ea8d13302a258bf9dcd7bbefa25b564e7d024d18128dc56386f346d45d843e998ce5031ccab38f8662f396a948455430cf0bf12c237590d59c776963f370bd8fbcdeacb0f40698717cc9159ff60ede857a10152b1eea2e6471f48cd07f29592c7baabaed615247b3fc89e006eb29fc331b98fa7951125fbbbd0a378cda421b1815ef80e5c812dac759fb39dfb6122209073c7b57f452fa93dc785a3c67db8906241e8da8745df0eeeb42f4db22c5dcd724c55256062f91b85a8ae8e3654ce6f8e63983106694cfc44eba90a91469b1b9d1b61295b75f2ce1fa42e8828abd5f95f0939fab8f9bc3594c7ab55830fd47161f19d01cc1129287cc9adcf44671b37d4" timestamp="1797059247" url="https://repo.zakius.xyz/fdroid/repo" version="20002">
+		<description>Android apps by zakius, built and released on GitHub.</description>
+	</repo>
+	<application id="com.zakius.caravan">
+		<id>com.zakius.caravan</id>
+		<added>2026-12-12</added>
+		<lastupdated>2026-12-12</lastupdated>
+		<name>caravan</name>
+		<summary></summary>
+		<desc>No description available</desc>
+		<license>Unknown</license>
+		<categories>fdroid</categories>
+		<category>fdroid</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<marketversion></marketversion>
+		<marketvercode>2147483647</marketvercode>
+		<package>
+			<version>0.1.76</version>
+			<versioncode>77</versioncode>
+			<apkname>caravanserai__v0.1.76__caravan-0.1.76.apk</apkname>
+			<hash type="sha256">dc28a6e09063fb44b880a180d1eb7604261c1597c11dc7e9e373d0d8c35136b9</hash>
+			<size>1530092</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-12</added>
+			<sig>b4cf8e4af41bec4e7cdd618d80feebae</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,WAKE_LOCK,com.zakius.caravan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+	<application id="com.zakius.dragoman">
+		<id>com.zakius.dragoman</id>
+		<added>2026-12-12</added>
+		<lastupdated>2026-12-12</lastupdated>
+		<name>dragoman</name>
+		<summary></summary>
+		<desc>No description available</desc>
+		<license>Unknown</license>
+		<categories>fdroid</categories>
+		<category>fdroid</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<marketversion></marketversion>
+		<marketvercode>2147483647</marketvercode>
+		<package>
+			<version>0.1.76</version>
+			<versioncode>77</versioncode>
+			<apkname>caravanserai__v0.1.76__dragoman-0.1.76.apk</apkname>
+			<hash type="sha256">8f6bc9d6465d99219514155b3b46338c7319cececfabbad6151d941dfa24e6d2</hash>
+			<size>1710270</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-12</added>
+			<sig>b4cf8e4af41bec4e7cdd618d80feebae</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,POST_NOTIFICATIONS,REQUEST_INSTALL_PACKAGES,UPDATE_PACKAGES_WITHOUT_USER_ACTION,WAKE_LOCK,com.zakius.dragoman.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+		</package>
+	</application>
+	<application id="com.zakius.finimal">
+		<id>com.zakius.finimal</id>
+		<added>2026-12-12</added>
+		<lastupdated>2026-12-12</lastupdated>
+		<name>finimal</name>
+		<summary></summary>
+		<desc>No description available</desc>
+		<license>Unknown</license>
+		<categories>fdroid</categories>
+		<category>fdroid</category>
+		<web></web>
+		<source></source>
+		<tracker></tracker>
+		<marketversion></marketversion>
+		<marketvercode>2147483647</marketvercode>
+		<package>
+			<version>0.10.19</version>
+			<versioncode>43</versioncode>
+			<apkname>finimal__v0.10.19__finimal-0.10.19-arm64-v8a.apk</apkname>
+			<hash type="sha256">96d259358ec9ef621790683b4794f64ce74c09642bbd8196ff9f43b805ba872f</hash>
+			<size>4616757</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-12</added>
+			<sig>4a1a9ce2ec20cf22668f973d54c98378</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_DATA_SYNC,INTERNET,POST_NOTIFICATIONS,RECEIVE_BOOT_COMPLETED,WAKE_LOCK,com.zakius.finimal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</permissions>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
+	</application>
+</fdroid>

@@ -1,0 +1,829 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: zakius
+---
+Type: desktop-application
+ID: io.github.zakius.courier
+Package: courier
+ProjectLicense: AGPL-3.0-or-later
+Name:
+  C: Mask Grimoire Courier
+Summary:
+  C: Unofficial Messenger client
+Description:
+  C: >-
+    <p>
+          Courier is an unofficial client for Messenger chats, including end-to-end
+          encrypted ones. It sends and shows text, replies, reactions, mentions and
+          attachments, and keeps your chats on your computer. It does not do calls,
+          stories or notifications.
+        </p>
+    <p>
+          Courier is a personal project, not affiliated with Meta. Meta does not allow
+          unofficial clients and may log you out or restrict an account that uses one.
+          Courier can stop working when Meta changes something.
+        </p>
+Developer:
+  id: io.github.zakius
+  name:
+    C: zakius
+Categories:
+- Network
+- InstantMessaging
+- Chat
+Keywords:
+  C:
+  - messenger
+  - facebook
+  - chat
+  - courier
+Url:
+  homepage: https://github.com/zakius/courier
+  bugtracker: https://github.com/zakius/courier/issues
+  vcs-browser: https://github.com/zakius/courier
+Icon:
+  cached:
+  - name: io.github.zakius.courier.png
+    width: 48
+    height: 48
+  - name: io.github.zakius.courier.png
+    width: 64
+    height: 64
+  - name: io.github.zakius.courier.png
+    width: 64
+    height: 64
+    scale: 2
+  - name: io.github.zakius.courier.png
+    width: 128
+    height: 128
+  - name: io.github.zakius.courier.png
+    width: 128
+    height: 128
+    scale: 2
+  stock: io.github.zakius.courier
+Launchable:
+  desktop-id:
+  - io.github.zakius.courier.desktop
+Requires:
+- display_length: 360
+Recommends:
+- control: keyboard
+- control: pointing
+Provides:
+  binaries:
+  - courier
+Releases:
+- version: 0.1.10
+  type: stable
+  unix-timestamp: 1797033600
+ContentRating:
+  oars-1.1:
+    social-chat: intense
+---
+Type: desktop-application
+ID: io.github.zakius.dragoman
+Package: dragoman
+ProjectLicense: GPL-3.0-only
+Name:
+  C: dragoman
+Summary:
+  C: YouTube Music, every title and lyric romanized
+Description:
+  C: >-
+    <p>A YouTube Music client that romanizes every non-Latin title, artist and lyric line (Japanese, Korean, Chinese,
+          Cyrillic, Greek and more), with karaoke lyrics, and controls that never move.</p>
+Developer:
+  id: io.github.zakius
+  name:
+    C: zakius
+Categories:
+- AudioVideo
+- Audio
+- Player
+Url:
+  homepage: https://github.com/zakius/caravanserai
+Icon:
+  cached:
+  - name: io.github.zakius.dragoman.png
+    width: 48
+    height: 48
+  - name: io.github.zakius.dragoman.png
+    width: 64
+    height: 64
+  - name: io.github.zakius.dragoman.png
+    width: 64
+    height: 64
+    scale: 2
+  - name: io.github.zakius.dragoman.png
+    width: 128
+    height: 128
+  - name: io.github.zakius.dragoman.png
+    width: 128
+    height: 128
+    scale: 2
+  stock: io.github.zakius.dragoman
+Launchable:
+  desktop-id:
+  - io.github.zakius.dragoman.desktop
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: io.github.zakius.finimal
+Package: finimal
+ProjectLicense: GPL-3.0-only
+Name:
+  C: finimal
+Summary:
+  C: Jellyfin client for movies and TV
+Description:
+  C: >-
+    <p>A Jellyfin client that goes straight to your movie and TV libraries. It keeps play state locally, so series
+          never restart from episode 1, buffers to the end of the episode on disk, and plays through mpv.</p>
+Developer:
+  id: io.github.zakius
+  name:
+    C: zakius
+Categories:
+- AudioVideo
+- Video
+- Player
+Url:
+  homepage: https://github.com/zakius/finimal
+Icon:
+  cached:
+  - name: io.github.zakius.finimal.png
+    width: 48
+    height: 48
+  - name: io.github.zakius.finimal.png
+    width: 64
+    height: 64
+  - name: io.github.zakius.finimal.png
+    width: 64
+    height: 64
+    scale: 2
+  - name: io.github.zakius.finimal.png
+    width: 128
+    height: 128
+  - name: io.github.zakius.finimal.png
+    width: 128
+    height: 128
+    scale: 2
+  stock: io.github.zakius.finimal
+Launchable:
+  desktop-id:
+  - io.github.zakius.finimal.desktop
+Releases:
+- version: 0.10.19
+  type: stable
+  unix-timestamp: 1797033600
+ContentRating:
+  oars-1.1: {}
+---
+Type: desktop-application
+ID: io.github.zakius.grampus
+Package: grampus
+ProjectLicense: GPL-2.0-or-later
+Name:
+  C: grampus
+Summary:
+  C: KDE's Dolphin file manager with some of Windows Explorer's habits
+Description:
+  C: >-
+    <p>grampus is KDE's Dolphin file manager with patches that give it some of Windows Explorer's habits.
+          Context menus open when the right button is released, a right-button drag asks whether to move, copy
+          or link, and the icon view lays out its grid as Windows 7 to 11 or Windows XP do.</p>
+    <p>It installs next to Dolphin as its own app, with its own settings, so Dolphin stays as it is.</p>
+Developer:
+  id: io.github.zakius
+  name:
+    C: zakius
+Categories:
+- System
+- FileTools
+- FileManager
+Keywords:
+  he:
+  - קבצים
+  - ניהול קבצים
+  - מנהל קבצים
+  - שיתופי רשת
+  - עיון בקבצים
+  - דפדפוף בקבצים
+  - דפדפן קבצים
+  - חוקר
+  - מאתר
+  - מוצא
+  - אקספלורר
+  - דפדפן קבצים
+  - סייר קבצים
+  - נווט קבצים
+  sl:
+  - datoteke
+  - upravljanje z datotekami
+  - brskanje po datotekah
+  - samba
+  - mrežni diski
+  - Raziskovalec
+  - Iskalec
+  eu:
+  - fitxategiak
+  - fitxategi kudeaketa
+  - fitxategiak arakatzea
+  - samba
+  - sare partekatzeak
+  - Esploratzailea
+  - Bilatzailea
+  vi:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - tệp
+  - quản lí tệp
+  - duyệt tệp
+  - chia sẻ mạng
+  pa:
+  - ਫਾਇਲ
+  - ਫਾਈਲ
+  - ਫ਼ਾਇਲ
+  - ਫ਼ਾਈਲਾਂ
+  - ਫਾਇਲ ਪਰਬੰਧ
+  - ਫਾਇਲ ਇੰਤਜ਼ਾਮ
+  - ਫਾਇਲ ਬਰਾਊਜ਼ਰ
+  - ਝਲਕ
+  - ਸਾਂਬਾ
+  - ਨੈ਼ਟਵਰਕ ਸਾਂਝ
+  - ਐਕਸਪਲੋਰਰ
+  - ਫਾਈਡਰ
+  sr-ijekavianlatin:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - fajlovi
+  - upravljanje fajlovima
+  - pregledanje fajlova
+  - Samba
+  - mrežna dijeljenja
+  ka:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  az:
+  - fayllar
+  - fayl idarəetməsi
+  - fayl bələdçisi
+  - smaba:şəbəkədə paylaşımlar
+  - Araşdırmaq
+  - Tapmaq
+  nb:
+  - filer
+  - filbehandling
+  - filutforskning
+  - samba
+  - nettverksressurser
+  - Explorer
+  - Finder
+  ja:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - ファイル
+  - ファイル管理
+  - ファイルブラウザ
+  - ネットワーク共有,エクスプローラー
+  de:
+  - Dateien
+  - Dateiverwaltung
+  - Dateien durchsuchen
+  - Samba
+  - Netzwerkfreigaben
+  - Explorer
+  - Finder
+  sr-ijekavian:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - фајлови
+  - управљање фајловима
+  - прегледање фајлова
+  - Самба
+  - мрежна дијељења
+  ia:
+  - files
+  - gestion de file
+  - navigation de file
+  - samba
+  - partes de rete
+  - Explorator
+  - Trovator
+  zh-TW:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - 檔案總管
+  - 檔案管理員
+  - 檔案
+  be:
+  - файлы
+  - кіраванне файламі
+  - агляд файлаў
+  - samba
+  - сеткавыя рэсурсы
+  - агляд
+  - пошук
+  gl:
+  - ficheiros
+  - xestión de ficheiros
+  - navegación de ficheiros
+  - samba
+  - comparticións de rede
+  - Explorer
+  - Finder
+  - arquivos
+  ga:
+  - comhaid
+  - bainistíocht comhad
+  - brabhsáil comhad
+  - samba
+  - comhroinnt líonra
+  - Explorer
+  - Finder
+  nn:
+  - filer
+  - filhandsaming
+  - filutforsking
+  - samba
+  - nettverksressursar
+  - Explorer
+  - Finder
+  pt:
+  - ficheiros
+  - gestão de ficheiros
+  - navegação de ficheiros
+  - samba
+  - partilhas de rede
+  - Explorador
+  - Pesquisa
+  zh-CN:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - 文件
+  - 文件夹
+  - 文件管理
+  - 文件浏览
+  - 共享
+  - 共享文件夹
+  - 网络共享
+  - 浏览器
+  - 访达
+  - 查找器
+  - wenjian
+  - wenjianguanli
+  - wenjianjia
+  - wenjianliulan
+  - SMB
+  - liulanqi
+  - fangda
+  pt-BR:
+  - arquivo
+  - gerenciamento de arquivos
+  - navegação de arquivos
+  - samba
+  - compartilhamentos de rede
+  - explorador
+  - localizador
+  el:
+  - αρχεία
+  - διαχείριση αρχείων
+  - περιήγηση
+  - samba
+  - δικτυακοί πόροι
+  - Εξερευνητής
+  - Αναζήτηση
+  C:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  fr:
+  - fichiers 
+  - gestion de fichiers 
+  - navigation parmi les fichiers 
+  - samba 
+  - partages sur réseau 
+  - explorateur 
+  - chercheur 
+  is:
+  - skrár
+  - skráastjórn
+  - skráaskoðun
+  - samba
+  - netsameignir
+  - Explorer
+  - Finder
+  da:
+  - filer
+  - filhåndtering
+  - stifinder
+  - filbrowsing
+  - samba
+  - netværksressourcer
+  - explorer
+  - finder
+  lt:
+  - failai
+  - failų valdymas
+  - failu valdymas
+  - failų tvarkymas
+  - failu tvarkymas
+  - failų naršymas
+  - failu narsymas
+  - samba
+  - tinklo viešiniai
+  - tinklo viesiniai
+  - Finder
+  - Explorer
+  ca:
+  - fitxers
+  - gestió de fitxers
+  - explorar fitxers
+  - samba
+  - comparticions de xarxa
+  - explorador
+  - cercador
+  sk:
+  - súbory
+  - správa súborov
+  - prehliadanie súborov
+  - samba
+  - zdieľanie v sieti
+  - Prieskumník
+  - Vyhľadávač
+  ro:
+  - fișiere
+  - gestiune fișiere
+  - răsfoire fișiere
+  - samba
+  - partajări de rețea
+  - unități de rețea
+  - Explorer
+  - Finder
+  sv:
+  - filer
+  - filhantering
+  - filbläddring
+  - samba
+  - delade nätverksresurser
+  - Utforskare
+  - Finder
+  ast:
+  - ficheros
+  - xestión de ficheros
+  - restolar ficheros
+  - samba
+  - esplorador
+  - comparticiones de rede
+  - compartición de rede
+  uk:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - файли
+  - керування файлами
+  - навігація
+  - самба
+  - спільні ресурси
+  - мережа
+  - експлорер
+  - провідник
+  - файндер
+  ru:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - файлы
+  - управление файлами
+  - просмотр файлов
+  - сетевые папки
+  bg:
+  - файлове
+  - управление на файлове
+  - преглед на файлове
+  - samba
+  - мрежови споделяния
+  - Explorer
+  - Търсене на файлове
+  es:
+  - archivos
+  - gestión de archivos
+  - administración de archivos
+  - exploración de archivos
+  - samba
+  - recursos compartidos de red
+  - gestor de archivos
+  - administrador de archivos
+  - explorador
+  - buscador
+  ar:
+  - ملف
+  - ملفات
+  - متصفح
+  - سامبا
+  - مشاركة
+  - إدارة
+  - إدارة ملفات
+  - شبكة
+  ko:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - 파일
+  - 파일 관리
+  - 파일 관리자
+  - 탐색
+  - 탐색기
+  - 삼바
+  - 네트워크 공유
+  hi:
+  - फ़ाइलें
+  - फ़ाइल प्रबंधन
+  - फ़ाइल ब्राउज़िंग
+  - सांबा
+  - नेटवर्क शेयर
+  - एक्सप्लोरर
+  - खोजक
+  sa:
+  - सञ्चिकाः
+  - सञ्चिकाप्रबन्धनम्
+  - सञ्चिकाब्राउजिंग्
+  - साम्बा
+  - जालसाझेदारी
+  - अन्वेषकः
+  - अन्वेषकः
+  it:
+  - file
+  - gestione dei file
+  - navigazione dei file
+  - samba
+  - condivisioni di rete
+  - Explorer
+  - Finder
+  id:
+  - file
+  - berkas
+  - pengelola file
+  - peramban file
+  - samba
+  - pembagian jaringan
+  - Explorer
+  - Finder
+  cs:
+  - soubory
+  - správa souborů
+  - prohlížení souborů
+  - samba
+  - síťová úložiště
+  - Explorer
+  - Finder
+  sr:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - фајлови
+  - управљање фајловима
+  - прегледање фајлова
+  - Самба
+  - мрежна дељења
+  fi:
+  - tiedostot
+  - tiedostonhallinta
+  - tiedostojen selaus
+  - samba
+  - verkko
+  - verkkojaot
+  - Explorer
+  - Finder
+  ta:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - கோப்புகள்
+  - கோப்பு
+  - கோப்பு மேலாண்மை
+  - கோப்பு நிர்வாகம்
+  - கோப்பு உலாவல்
+  - பிணையப் பகிர்வுகள்
+  - பிணைய பகிர்வுகள்
+  - உலாவி
+  lv:
+  - datnes
+  - faili
+  - datņu pārvaldnieks
+  - datņu pārlūks
+  - failu pārvaldnieks
+  - failu pārlūks
+  - samba
+  - tīkls
+  - Explorer
+  - Finder
+  hu:
+  - fájlok
+  - fájlkezelés
+  - fájlböngészés
+  - samba
+  - hálózati megosztások
+  - Explorer
+  - Finder
+  ca-valencia:
+  - fitxers
+  - gestió de fitxers
+  - explorar fitxers
+  - samba
+  - comparticions de xarxa
+  - explorador
+  - buscador
+  pl:
+  - pliki
+  - zarządzenie plikami
+  - przeglądanie plików
+  - samba
+  - udziały sieciowe
+  - Przeglądarka
+  - Finder
+  en-GB:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  ie:
+  - files
+  - gestie
+  - gerente
+  - navigation
+  - rete
+  - samba
+  - partite
+  - Explorer
+  - Finder
+  eo:
+  - dosieroj
+  - dosieradministrado
+  - dosierfoliumado
+  - samba
+  - retkunhavigoj
+  - Explorer
+  - Finder
+  nl:
+  - bestanden
+  - bestandsbeheer
+  - bladeren in bestanden
+  - samba
+  - netwerk-shares
+  - verkenner
+  - zoeksysteem
+  tr:
+  - dosyalar
+  - dosya yönetimi
+  - dosya göz at
+  - samba
+  - ağ paylaşımları
+  - Explorer
+  - Finder
+  - gezgin
+  sr-Latn:
+  - files
+  - file management
+  - file browsing
+  - samba
+  - network shares
+  - Explorer
+  - Finder
+  - fajlovi
+  - upravljanje fajlovima
+  - pregledanje fajlova
+  - Samba
+  - mrežna deljenja
+Url:
+  homepage: https://github.com/zakius/grampus
+  bugtracker: https://github.com/zakius/grampus/issues
+Icon:
+  cached:
+  - name: io.github.zakius.grampus.png
+    width: 48
+    height: 48
+  - name: io.github.zakius.grampus.png
+    width: 64
+    height: 64
+  - name: io.github.zakius.grampus.png
+    width: 64
+    height: 64
+    scale: 2
+  - name: io.github.zakius.grampus.png
+    width: 128
+    height: 128
+  - name: io.github.zakius.grampus.png
+    width: 128
+    height: 128
+    scale: 2
+  stock: io.github.zakius.grampus
+Launchable:
+  desktop-id:
+  - io.github.zakius.grampus.desktop
+Provides:
+  binaries:
+  - grampus
+  mediatypes:
+  - inode/directory
+Releases:
+- version: 26.08.3-15
+  type: stable
+  unix-timestamp: 1796515200
+ContentRating:
+  oars-1.1: {}
+---
+Type: addon
+ID: io.github.zakius.kwake
+Package: kwake
+Extends:
+- org.kde.plasmashell
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Kwake
+Summary:
+  C: Show or hide chosen applications with a global shortcut
+Description:
+  C: >-
+    <p>
+          Kwake is a KWin script that gives chosen applications a global shortcut.
+          Press it to raise and focus the application's window, and press it again
+          to minimise the window.
+        </p>
+    <p>
+          You add applications on a settings page in System Settings. Kwake does not
+          start applications that are not running.
+        </p>
+Developer:
+  id: io.github.zakius
+  name:
+    C: zakius
+Url:
+  homepage: https://github.com/zakius/kwake
+  bugtracker: https://github.com/zakius/kwake/issues
+Releases:
+- version: 3.3.2
+  type: stable
+  unix-timestamp: 1797033600

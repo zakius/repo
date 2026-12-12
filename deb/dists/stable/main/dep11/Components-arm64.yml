@@ -1,0 +1,37 @@
+---
+File: DEP-11
+Version: '1.0'
+Origin: zakius
+---
+Type: addon
+ID: io.github.zakius.kwake
+Package: kwake
+Extends:
+- org.kde.plasmashell
+ProjectLicense: GPL-3.0-or-later
+Name:
+  C: Kwake
+Summary:
+  C: Show or hide chosen applications with a global shortcut
+Description:
+  C: >-
+    <p>
+          Kwake is a KWin script that gives chosen applications a global shortcut.
+          Press it to raise and focus the application's window, and press it again
+          to minimise the window.
+        </p>
+    <p>
+          You add applications on a settings page in System Settings. Kwake does not
+          start applications that are not running.
+        </p>
+Developer:
+  id: io.github.zakius
+  name:
+    C: zakius
+Url:
+  homepage: https://github.com/zakius/kwake
+  bugtracker: https://github.com/zakius/kwake/issues
+Releases:
+- version: 3.3.2
+  type: stable
+  unix-timestamp: 1797033600

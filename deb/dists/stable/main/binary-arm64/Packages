@@ -1,0 +1,33 @@
+Package: kwake
+Architecture: arm64
+Version: 3.3.5
+Priority: optional
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Installed-Size: 222
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libglx0, libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libopengl0, libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Filename: ./kwake/v3.3.5/kwake-arm64.deb
+Size: 65856
+MD5sum: 09faff5ca1c4dcc2f7de27ec5647e5b7
+SHA1: effa4aa51e6e5069c56a5519d0587f64f8e067f7
+SHA256: f3f3b86bf7027dd18b801b43ed94e7b3be1bf78c96dd3a4378607880a84cc4c5
+SHA512: d40e16b87947362cb3e41c1fcadfaf3fe387deba260d2117a582ab88004579bd7df850d03cbfbbfad051c487764692f4ea7affcf7878f2a81d1d1ccf7cac683d
+Homepage: https://github.com/zakius/kwake
+Description: KWin script that raises or minimises chosen applications by global shortcut.
+ Includes its settings page for System Settings.
+
+Package: plasma-tiledstart
+Architecture: all
+Version: 0.1.3
+Priority: optional
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Installed-Size: 534
+Depends: plasma-workspace (>= 4:6.0), python3
+Filename: ./tiledstart/v0.1.3/plasma-tiledstart_all.deb
+Size: 148296
+MD5sum: bbc6cc0a0bf3125d40d0af4ebeae3a1e
+SHA1: 1fe2d03229439269577401b8dd1dabaccfc5615c
+SHA256: a1e6f6d356d0f31be56091b5215b44c0f67d05982cf622722d899cae0efa03a5
+SHA512: 321dbb64e468279820940a1173e106568b4f54f3143bc188f8f66f35d62718fac1e19c9f84b58af3e458892decd869a76029b62632ab234915c884aa05de00ee
+Homepage: https://github.com/zakius/tiledstart
+Description: Full-screen, Windows 10 style start menu with tiles for Plasma 6.
+

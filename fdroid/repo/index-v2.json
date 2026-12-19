@@ -1,0 +1,367 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "zakius"
+    },
+    "description": {
+      "en-US": "Android apps by zakius, built and released on GitHub."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "21b72872981dd1160ba592162fa1bc7af5b058c1f6703ad18bb54441371f80b6",
+        "size": 675
+      }
+    },
+    "address": "https://repo.zakius.xyz/fdroid/repo",
+    "timestamp": 1797692985000,
+    "categories": {
+      "fdroid": {
+        "name": {
+          "en-US": "fdroid"
+        }
+      }
+    }
+  },
+  "packages": {
+    "com.zakius.caravan": {
+      "metadata": {
+        "added": 1797692984000,
+        "categories": [
+          "fdroid"
+        ],
+        "lastUpdated": 1797692984000,
+        "name": {
+          "en-US": "caravan"
+        },
+        "preferredSigner": "d29d39ff44e02b2fed3e62b2834f335ac64a6643d248f514c021fd2af8233a0b"
+      },
+      "versions": {
+        "1d02047fd3d2ff4941afc9eacfe477c6ecdebd9003eebe8092f432bd7f3f4a14": {
+          "added": 1797692984000,
+          "file": {
+            "name": "/caravanserai__v0.1.79__caravan-0.1.79.apk",
+            "sha256": "1d02047fd3d2ff4941afc9eacfe477c6ecdebd9003eebe8092f432bd7f3f4a14",
+            "size": 2930924
+          },
+          "manifest": {
+            "versionName": "0.1.79",
+            "versionCode": 80,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "d29d39ff44e02b2fed3e62b2834f335ac64a6643d248f514c021fd2af8233a0b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "com.zakius.caravan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.zakius.dragoman": {
+      "metadata": {
+        "added": 1797692984000,
+        "categories": [
+          "fdroid"
+        ],
+        "lastUpdated": 1797692984000,
+        "name": {
+          "en-US": "dragoman"
+        },
+        "preferredSigner": "d29d39ff44e02b2fed3e62b2834f335ac64a6643d248f514c021fd2af8233a0b"
+      },
+      "versions": {
+        "50c541e746d40ccee87ad2fe1b31c177547589183afa2c64486532af81cde718": {
+          "added": 1797692984000,
+          "file": {
+            "name": "/caravanserai__v0.1.79__dragoman-0.1.79.apk",
+            "sha256": "50c541e746d40ccee87ad2fe1b31c177547589183afa2c64486532af81cde718",
+            "size": 3328190
+          },
+          "manifest": {
+            "versionName": "0.1.79",
+            "versionCode": 80,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "d29d39ff44e02b2fed3e62b2834f335ac64a6643d248f514c021fd2af8233a0b"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.REQUEST_INSTALL_PACKAGES"
+              },
+              {
+                "name": "android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"
+              },
+              {
+                "name": "com.zakius.dragoman.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "com.zakius.finimal": {
+      "metadata": {
+        "added": 1797692984000,
+        "categories": [
+          "fdroid"
+        ],
+        "lastUpdated": 1797692985000,
+        "name": {
+          "en-US": "finimal"
+        },
+        "preferredSigner": "ee147dc5caf37dae6415f0880510a6d764336a2d53a7c3d37c752f7760b96c2d"
+      },
+      "versions": {
+        "0001025422c5f30ffec8b6a9175ecf0a302220b470c6aae3c3e0b01e37a1cab5": {
+          "added": 1797692984000,
+          "file": {
+            "name": "/finimal__v0.10.22__finimal-0.10.22-arm64-v8a.apk",
+            "sha256": "0001025422c5f30ffec8b6a9175ecf0a302220b470c6aae3c3e0b01e37a1cab5",
+            "size": 6980149
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.10.22",
+            "versionCode": 46,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ee147dc5caf37dae6415f0880510a6d764336a2d53a7c3d37c752f7760b96c2d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.zakius.finimal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "e22f5e31218fe155644905eccf7d6bef98b5c3d92d5173aa019c46c0f9e0488e": {
+          "added": 1797692985000,
+          "file": {
+            "name": "/finimal__v0.10.22__finimal-0.10.22-armeabi-v7a.apk",
+            "sha256": "e22f5e31218fe155644905eccf7d6bef98b5c3d92d5173aa019c46c0f9e0488e",
+            "size": 6804029
+          },
+          "manifest": {
+            "nativecode": [
+              "armeabi-v7a"
+            ],
+            "versionName": "0.10.22",
+            "versionCode": 46,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ee147dc5caf37dae6415f0880510a6d764336a2d53a7c3d37c752f7760b96c2d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.zakius.finimal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "15e1c7ba70ed94d86b2e6f28aa0596191b9089aa5844115a6623d7600460e52b": {
+          "added": 1797692985000,
+          "file": {
+            "name": "/finimal__v0.10.22__finimal-0.10.22-x86.apk",
+            "sha256": "15e1c7ba70ed94d86b2e6f28aa0596191b9089aa5844115a6623d7600460e52b",
+            "size": 7033373
+          },
+          "manifest": {
+            "nativecode": [
+              "x86"
+            ],
+            "versionName": "0.10.22",
+            "versionCode": 46,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ee147dc5caf37dae6415f0880510a6d764336a2d53a7c3d37c752f7760b96c2d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.zakius.finimal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "e6b70a163aa0f4c15cc874052b14b0aaee5e07b49f464b74baef37cb513e15be": {
+          "added": 1797692985000,
+          "file": {
+            "name": "/finimal__v0.10.22__finimal-0.10.22-x86_64.apk",
+            "sha256": "e6b70a163aa0f4c15cc874052b14b0aaee5e07b49f464b74baef37cb513e15be",
+            "size": 7025193
+          },
+          "manifest": {
+            "nativecode": [
+              "x86_64"
+            ],
+            "versionName": "0.10.22",
+            "versionCode": 46,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "ee147dc5caf37dae6415f0880510a6d764336a2d53a7c3d37c752f7760b96c2d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_DATA_SYNC"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "com.zakius.finimal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

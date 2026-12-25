@@ -1,0 +1,126 @@
+Package: dragoman
+Architecture: amd64
+Version: 0.1.80
+Priority: optional
+Section: sound
+Maintainer: zakius <zakius@users.noreply.github.com>
+Installed-Size: 35404
+Depends: java21-runtime, libgl1
+Filename: ./caravanserai/v0.1.80/dragoman_0.1.80_amd64.deb
+Size: 13671664
+MD5sum: 9f166f229187cec994b0b1ed65b836bb
+SHA1: 88e545844ebec4c309e974b043ade0e3a2e6660e
+SHA256: 0ba2d1e13631de5a9599adf79c92712a1992cf3a28f3d58c2e0bff184e4f40c9
+SHA512: 79aa47494e48f9a1766e28832234911b4d7a11eed8611ee08daf86237b6e32b2021ab0d0a5261932f4dcd2c2ee590048144858b0ae36f35a7c78c0f3f91488c3
+Homepage: https://github.com/zakius/caravanserai
+Description: YouTube Music, every title and lyric romanized
+ A YouTube Music client that romanizes every non-Latin title, artist and lyric line, with karaoke lyrics, and
+ controls that never move.
+
+Package: courier
+Architecture: amd64
+Version: 0.1.19-1
+Priority: optional
+Section: net
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Installed-Size: 33468
+Depends: libc6 (>= 2.34), libdav1d7 (>= 0.1.0), libgcc-s1 (>= 4.2), libglib2.0-0t64 (>= 2.66.0), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.18), libpango-1.0-0 (>= 1.32.4), libsoup-3.0-0 (>= 2.32.2), libwebkitgtk-6.0-4 (>= 2.39.7)
+Recommends: libgtk-4-media-gstreamer, librsvg2-common
+Filename: ./courier/v0.1.19/courier_0.1.19-1_amd64.deb
+Size: 8853100
+MD5sum: 991a6dccc437d1a9de4e7b7cc684f48d
+SHA1: adc72324a42cc5931b5aff86848efe57dc3ffb65
+SHA256: aae653d765d37448e31a1a66d2bd1ff940bb3a7e292bccd4801c832ff99b31bf
+SHA512: 2ca896d730a8925365b8a0d81c30757e76a7e148803d985a368771758c4ce41b1b105800a247ea329a6ca48041f6cd4d7bce5d46d0497ad11e0a19c6e55a0901
+Homepage: https://github.com/zakius/courier
+Description: Unofficial Messenger client for the Linux desktop
+ Mask Grimoire Courier is an unofficial Messenger client for the Linux
+ desktop, built with GTK 4.
+
+Package: finimal
+Architecture: amd64
+Version: 0.10.29
+Priority: optional
+Section: video
+Maintainer: zakius <zakius@users.noreply.github.com>
+Installed-Size: 126388
+Depends: libmpv2, libgl1, libc6 (>= 2.34), zlib1g, libx11-6, libxext6, libxi6, libxrandr2, libxrender1, libxtst6, libfontconfig1, libfreetype6
+Filename: ./finimal/v0.10.29/finimal_0.10.29_amd64.deb
+Size: 31173696
+MD5sum: 3c6b630589a9139885484a135387f181
+SHA1: 523b028bba32a7ce4814e2d4c545ee06ce3b4e8f
+SHA256: f0d027a1011385fbfd7453803f64df6f45c5c7faa6235b5766ef0143dab2148b
+SHA512: f06fde5182ffdf971424788c0fa6d6c9281e209d881ddafe4d13ff0bd27b3b76d93011b007c26f59449927df2bce37b77ffb575f90fb73bf83af9e7bee680bbf
+Homepage: https://github.com/zakius/finimal
+Description: Jellyfin client for movies and TV
+ Goes straight to your movie and TV libraries, keeps play state locally so series never restart from
+ episode 1, buffers to the end of the episode on disk, and plays through mpv.
+
+Package: grampus
+Architecture: amd64
+Version: 26.08.3-53
+Priority: optional
+Section: utils
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Depends: kio6, libc6 (>= 2.34), libdolphinvcs6 (>= 4:24.05.2), libkf6bookmarks6 (>= 6.0.0), libkf6bookmarkswidgets6 (>= 6.0.0), libkf6codecs6 (>= 6.0.0), libkf6colorscheme6 (>= 6.6), libkf6completion6 (>= 6.0.0), libkf6configcore6 (>= 6.23.0), libkf6configgui6 (>= 6.23.0), libkf6configwidgets6 (>= 6.9.0), libkf6coreaddons6 (>= 6.0.0), libkf6crash6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6filemetadata3 (>= 6.0.0), libkf6guiaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6iconthemes6 (>= 6.5.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kcmutils6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kiocore6 (>= 6.8.0), libkf6kiofilewidgets6 (>= 6.21.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.24.0), libkf6newstuffwidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6parts6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6solid6 (>= 6.0.0), libkf6textwidgets6 (>= 6.0.0), libkf6userfeedbackcore6 (>= 6.0.0), libkf6userfeedbackwidgets6 (>= 6.0.0), libkf6widgetsaddons6 (>= 6.3.0), libkf6windowsystem6 (>= 6.0.0), libkf6xmlgui6 (>= 6.0.0), libpackagekitqt6-2 (>= 1.1.1), libqt6core6t64 (>= 6.11.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.11.2), libqt6widgets6 (>= 6.10.2), libqt6xml6 (>= 6.6.0), libstdc++6 (>= 13.1), qt6-base-private-abi (= 6.11.2)
+Filename: ./grampus/v26.08.3-53/grampus_26.08.3-53_amd64.deb
+Size: 1021816
+MD5sum: b079a8788e99b948031a353cc2187ed6
+SHA1: ea4ca93adaa885a06057f2f7943eb88095a865cc
+SHA256: 5cdd92d533a46eb77ef888f9f2a6262ebd237201ae74c1b491804bb237e5ce83
+SHA512: 555d8c8fdf11e8eccc330d2587864422acaeee983d2958c7efdc9e46a5c0da25adfc73d3ebe0a333f8f7c736a13d605834620a33392a513c3cfed66e8c724d31
+Homepage: https://github.com/zakius/grampus
+Description: KDE's Dolphin file manager with some of Windows Explorer's habits
+ grampus is KDE's Dolphin file manager with patches that give it some of Windows
+ Explorer's habits. It installs next to Dolphin, with its own settings.
+
+Package: kwake
+Architecture: amd64
+Version: 3.3.6
+Priority: optional
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Installed-Size: 168
+Depends: libc6 (>= 2.14), libgcc-s1 (>= 3.0), libglx0, libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libopengl0, libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Filename: ./kwake/v3.3.6/kwake-amd64.deb
+Size: 64076
+MD5sum: 2ef7e7f2fee95068c1bf74d3d7bb58ae
+SHA1: 7844783b5ccfd1186bda916cc6042a8667f4b34c
+SHA256: a33b7bde86a1475eeae6a211045e27dd47731215069b953f23a6b349be7cff41
+SHA512: a0c09b7f10237e65e9054c0ca0bcc8908d05dca5443a0813886a773a02ee6b120aa716ff6a229158b3a5528e8aa2e269d7d3ef93b4b0f564b89e1619dea14221
+Homepage: https://github.com/zakius/kwake
+Description: KWin script that raises or minimises chosen applications by global shortcut.
+ Includes its settings page for System Settings.
+
+Package: kwake
+Architecture: arm64
+Version: 3.3.6
+Priority: optional
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Installed-Size: 224
+Depends: libc6 (>= 2.17), libgcc-s1 (>= 3.0), libglx0, libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6kcmutilscore6 (>= 6.0.0), libkf6kcmutilsquick6 (>= 6.0.0), libopengl0, libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.4.0), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6widgets6 (>= 6.1.2), libstdc++6 (>= 5)
+Filename: ./kwake/v3.3.6/kwake-arm64.deb
+Size: 66322
+MD5sum: f1622231b9f01aac8a9102b61bafee57
+SHA1: 0e1d461d536ccc8b2fe0cf6eae8095d33a59c313
+SHA256: ab41ac7cd1e1c5181d13620e0fa79e4ca47a3bee0e256f7bdd4a24173b7631b6
+SHA512: 0daabc962faa827f0643a14657abdb305b8accbb1d9ee5addb2dee16f28de70d078bb783796a9929ce51af2891e23127ea8dcdc9d16ae64691eeb251a423eaa4
+Homepage: https://github.com/zakius/kwake
+Description: KWin script that raises or minimises chosen applications by global shortcut.
+ Includes its settings page for System Settings.
+
+Package: plasma-tiledstart
+Architecture: all
+Version: 0.1.6
+Priority: optional
+Maintainer: zakius <2071503+zakius@users.noreply.github.com>
+Installed-Size: 423
+Depends: plasma-workspace (>= 4:6.0), python3
+Filename: ./tiledstart/v0.1.6/plasma-tiledstart_all.deb
+Size: 88180
+MD5sum: b13cb5c60339e0b12866103bc0bda493
+SHA1: 4460913c38c5514678511c0e43584c5e04ae649b
+SHA256: f595007272de2a061e0aef2027310981017b08ea87f996c8ad09380ad7012d96
+SHA512: 88851312a940586557852f6a9b52f44adacd0297d9b1eb6ea33336e3ba430ebca430156a9489fac5d4d5b1a18f431a78f3ebce9f8950d2bf65ac42aeb45997eb
+Homepage: https://github.com/zakius/tiledstart
+Description: Full-screen, Windows 10 style start menu with tiles for Plasma 6.
+

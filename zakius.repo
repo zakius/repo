@@ -1,0 +1,9 @@
+[zakius]
+name=zakius
+baseurl=https://repo.zakius.xyz/rpm
+enabled=1
+# The packages aren't signed; the signed repodata carries their checksums.
+gpgcheck=0
+repo_gpgcheck=1
+gpgkey=https://repo.zakius.xyz/zakius.asc
+metadata_expire=1h

@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Mon, 28 Dec 2026 01:21:11 +0000
+Label: zakius
+Origin: zakius
+MD5Sum:
+ 4ac54ba82e0f6ed403f49033b5636bfb             7733 Packages
+ 3fa910da917688cf7950a0bdc675852d             2966 Packages.gz
+ cd4a927fab9b9cefedf8f6a9f777a814               67 Release
+SHA1:
+ 968cd1ab6ae027612c1e1905fa44af3b034a110f             7733 Packages
+ 95a2d9f9a4dbd2838b5ff07b21cad3fa6e3f3e61             2966 Packages.gz
+ 59057049d43e4347a0a5f8cb0e768389bda405db               67 Release
+SHA256:
+ 73a0bb9d15a8254edfb6880625291a1d655c0d7bd967cd88f793c19fccf900d2             7733 Packages
+ a89910e0bc473f9b069ac34d05ba40e555eeddb8c03def21955ecef8470d548d             2966 Packages.gz
+ e44089494ca1f352edb8e42d3a2611e4c839f17aa653edf17c541c30c26f87a2               67 Release
+SHA512:
+ f8e202961b2438a5f539ba7f1e69a4d307140abca6cce2f891f938e963beed847485cf5203e4724f8955835ed0f9b2329faad2d7c3841df7124f3ee5eed93791             7733 Packages
+ 45d738e8ff7f4075082e3a37ee8eba4a7a3c8028a0a4ff648d6ec29be7ad1a62e295e252f020f2f8d65006d67a9403c34f4355b0659bc46f43c83875919ab5a4             2966 Packages.gz
+ 8801b20542b4c4c57a3539888b557c216008421362f62cb02d45c01c7aec126872ef1657d0200fdc5e319e3158c5f67713bd2a36d2f62476373e8f89b025799f               67 Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEElGUu3Cg01S5y6FS4WzARbypyej4FAmsxuYcACgkQWzARbypy
+ej411BAAuojn2F4rtkNM0bWFJ8NZfxo5pp4922nHtcOiXczFmeEwQpVm4w6mtcun
+cRR117aWsFICfBsM9J3/OAlic4bnZ4Og6XE8b1dqKXrhz+qCwujgj3bGnVNo9gTl
+kxMdKajnAWcU5ivnTbV8FPuI89y6ENghueGnHv7K7eWAVx9gz3I/q75hGSBVEnzb
+LNRYhlPA/fxsa9XpGXc+QMGcGCWQP7H/Z73cvqjnG6PpYMj62d1Voxy5XlzUpbWQ
+ZoyXwgN0DInISXwtEjcXzMNUt01eHhklGrEFqtEtaXOWIP3Jn/DffhDxMXUvH0K+
+XXVlKlL1DzEAszB/K5Pt1VqsfTe+g2rsjafXPY4iqgXpBkQmlNiBQAQG9Iaoztmp
+5JBqtD7GUa+fXbpcqpbcrMDX0rBVLtx9wWEopPtatHOX3VAWy1Oy/l/RgzFDP77p
+8luAzPSocIW2UYNLp78IZ/0Zw8vX/hGMTTPbXFVAohf7oToRcSBND9JfLAJJEK6p
+PiYN/LIeJN6LrfWaTUUKiaV+JckIoeja/KwLNwlDR6piAni1irgseNg5Jljk3/pD
+pIxTYa6tXVyp2dqFOm5UoY64hm/nalBlDo7dQtWYvktJAmB0g+7gWfkXgBqlYYmP
+JjOqDL6owZ9/RsnIK0xevPBhQk2kgwHwDrB9AdOfMOMGxEhVW9w=
+=BtfJ
+-----END PGP SIGNATURE-----
